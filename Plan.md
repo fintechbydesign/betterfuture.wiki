@@ -24,3 +24,5 @@
 5. ?recoknition score
 
 ### Day 3
+1. upload videos - resize issues
+2. Recoknition
