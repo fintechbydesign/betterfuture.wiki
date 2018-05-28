@@ -25,6 +25,7 @@
 5. ?recoknition score
 
 ### Day 3
+1. order of images on wonderwall (irregular downloads)
 1. upload videos - resize issues
 2. Recoknition
 3. push events to wonderwall ?
