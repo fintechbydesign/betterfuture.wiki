@@ -17,6 +17,7 @@
 12. e2e: delete user images (? to keep database clean) 
 
 ## Day 2
+1. CORS issues if not proxying server calls
 1. serve from AWS
 2. wonderwall fetch
 3. wonderwall admin fetch
