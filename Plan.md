@@ -1,13 +1,19 @@
 # Hackathon Plan
 
-## Day 2 / 3
-1. CORS issues if not proxying server calls
-1. serve from AWS
+## Day 3
+1. end-to-end cleanup - client + wonderwall integration 
+1. client wonderwall
+1. set up www.deedit.org (cname)
+1. create events and badges (logic)
 
+### Post haackathon
+1. styling & content
+2. URL's in text
+3. text on top of badges
+4. tile pop-up on wonderwall
 
 
 ### Wishlist
-* delete user images
 * Admin password for admin wonderwall
 * Recoknition score
 * Upload videos?
