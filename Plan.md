@@ -4,9 +4,9 @@
 1. add city to updateDeed
 1. set up www.deedit.org (cname)
 1. mimetypes
+1. create events and badges (logic)
 1. end-to-end cleanup - client + wonderwall integration 
 1. client wonderwall
-1. create events and badges (logic)
 
 ### Post haackathon
 1. styling & content
