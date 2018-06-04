@@ -25,7 +25,7 @@
 * Push events to wonderwall 
 * wheel of fortune for Louise
 
-# Lens Plan
+# Lens Plan (JS: 5-10) 
 ???
 
 
