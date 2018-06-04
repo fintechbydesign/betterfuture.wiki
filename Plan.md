@@ -6,14 +6,14 @@
 1. megadeed calculation + visual goodies
 1. no framed wonderwall in dashboard
 
-## Client
+## Client (JS: up to 5 days plus test support)
 1. UI Megadeed / deed selection components
 1. UI styling
 1. SocialBite integration
 1. Asset integration (aka images/ fonts) + build
 1. Fixes for different devices/OS/browser combinations
 
-## Wonderwall
+## Wonderwall (JS: 2 days)
 1. styling & content
 1. text on top of badges
 1. tile pop-up - data population
